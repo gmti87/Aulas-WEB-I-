@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro</title>
+    <link rel="stylesheet" href="./style/cadastro.css">
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css"
+        integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+
+</head>
+
+<body>
+    <header>
+        <h2>Cadastro/Grids em HTML</h2>
+    </header>
+
+    <div class="cadastro">
+        <div class="row">
+            <div class="col-md-3">
+                <div class="form-group">
+                    <label for="cpfInput">CPF</label>
+                    <input type="text" class="form-control" id="cpfInput">
+                </div>
+            </div>
+
+            <div class="col-md-6 offset-md-1">
+                <div class="form-group">
+                    <label for="nomeInput">Nome Completo</label>
+                    <input type="text" class="form-control" id="nomeInput">
+                </div>
+            </div>
+
+            <div class="col-md-2">
+                <div class="form-group">
+                    <label for="dataNascInput">Data de Nascimento</label>
+                    <input type="text" class="form-control" id="dataNascInput">
+                </div>
+            </div>
+        </div>
+
+        <!-- segunda linha -->
+        <div class="row">
+            <div class="col-md-4">
+                <div class="form-group">
+                    <label for="rgInput">RG</label>
+                    <input type="text" class="form-control" id="rgInput">
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="form-group">
+                    <label for="emailInput">Email</label>
+                    <input type="email" class="form-control" placeholder="Entre com seu email" id="emailInput">
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="form-group">
+                    <label for="cnfemailInput">Confirme e-mail</label>
+                    <input type="email" class="form-control" id="cnfemailInput">
+                </div>
+            </div>
+
+        </div>
+
+        <!-- terceira linha -->
+        <div>
+            <div class="row">
+                <div class="col-md-3 offset-md-0">
+                    <label>Formação</label>
+                    <select class="form-control" id="formacao">
+                        <option>Colegial</option>
+                        <option>Ginasial</option>
+                        <option>Superior</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+
+        <!-- quarta linha -->
+        <hr />
+        <div class="row">
+            <div class="col-md-3 offset-md-0">
+                <label class="radio-button">
+                    <input type="radio" name="sexoInput" id="chk" value="masculino" checked />Masculino
+                </label>
+                <label class="radio-button">
+                    <input type="radio" name="sexoInput" id="chk" value="feminino" />Feminino
+                </label>
+            </div>
+
+            <div class="col-md-8 offset-md-1">
+                <label>Experiẽncia</label>
+                <input type="checkbox" id="chk" class="checkbox-item" value="administrativa">Administrativa
+                <input type="checkbox" id="chk" class="checkbox-item" value="comercial">Comercial
+                <input type="checkbox" id="chk" class="checkbox-item" value="producao">Produção
+                <input type="checkbox" id="chk" class="checkbox-item" value="manutencao">Manutenção
+            </div>
+        </div>
+
+        <br />
+
+        <div>
+            <button type="button" onclick="salvar()" class="btn btn-success">Sucesso</button>
+            <button type="button" class="btn btn-warning">Cancelar</button>
+        </div>
+
+        
+
+    </div>
+
+    <!-- JavaScript (Opcional) -->
+    <!-- jQuery primeiro, depois Popper.js, depois Bootstrap JS -->
+    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"
+        integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo"
+        crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js"
+        integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q"
+        crossorigin="anonymous"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js"
+        integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl"
+        crossorigin="anonymous"></script>
+
+    <script src="./script/script.js"></script>
+
+</body>
+
+</html>
